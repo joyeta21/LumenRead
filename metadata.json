@@ -1,0 +1,6 @@
+{
+  "name": "LumenRead",
+  "description": "60-Second Webcam Reading Check & Smart Adaptive Reader",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
